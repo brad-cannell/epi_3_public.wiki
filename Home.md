@@ -1,4 +1,4 @@
-Welcome to the epi_3_public wiki!
+# Welcome to the epi_3_public wiki!
 
 This is the public repository for Brad Cannell’s Epidemiology III course
 at UTHealth. It is still under development. Currently, this repository
@@ -18,3 +18,7 @@ There is also an Epidemiology 3 Private Repository
 being used for:
 
 1.  R code for module quizzes.
+
+# Page history
+
+At one point, this repository was used for a website for Epidemiology III. All of those files have been removed. 
