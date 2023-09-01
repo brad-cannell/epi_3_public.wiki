@@ -38,6 +38,14 @@ At the beginning of each in-person lab session students will complete a warm-up 
   - Is it still an issue if we serve the slides from GitHub pages?
   - Is it still an issue if we try a different embed type (i.e., Response link, PollEv page, or Live presentation view)
 
+- How would this work in practice?
+  - Open the lab warm-up in gh-pages.
+  - Advance through the slides.
+  - Students answer polls as the come up. But, which activities do they see? I think the active activity is based on:
+    - What is showing in presenter view on on the PE website or 
+    - The current PowerPoint slide the presenter is using.
+    - I'm not sure that PE will recognize the activity being shown on a RevealJS slide. I guess that's what we need to figure out.
+
 - Should we turn epi3_public into a website? Students would click on links to view lab HTML files and RevealJS presentations. Test this out with one lab and one lab warm-up. test_quarto_class_website.
 
 - Should we try out a PowerPoint alternative?
