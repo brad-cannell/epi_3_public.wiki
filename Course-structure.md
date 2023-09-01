@@ -45,6 +45,9 @@ At the beginning of each in-person lab session students will complete a warm-up 
     - What is showing in presenter view on on the PE website or 
     - The current PowerPoint slide the presenter is using.
     - I'm not sure that PE will recognize the activity being shown on a RevealJS slide. I guess that's what we need to figure out.
+      - If we use response link, the student can complete the activity at any time, but they need to do it from inside of the RevealJS presentation. There is no QR code or anything.  Also, the results don't show on the screen. This is meant for embedding a poll in a website and having people complete it asynchronously. This isn't really what we want. 
+      - If we use PollEv page, I need to individually activate each activity for it to work. That sort of defeats the purpose.
+      - If we use Live presentation, I need to individually activate each activity for it to work. That sort of defeats the purpose.
 
 - Should we turn epi3_public into a website? Students would click on links to view lab HTML files and RevealJS presentations. Test this out with one lab and one lab warm-up. test_quarto_class_website.
 
