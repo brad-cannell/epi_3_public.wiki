@@ -22,6 +22,7 @@ At the beginning of each in-person lab session students will complete a warm-up 
 - Should we embed Poll Everywhere activities in RevealJS or PowerPoint?
   - PowerPoint is easier to work with and Poll Everywhere plays nicely/works naturally with it.
   - RevealJS displays R code nicely and can be checked into version control. It can also be displayed as a webpage.
+    - Here is a [summary of the issues](https://github.com/brad-cannell/test_quarto_revealjs/wiki/Embedding-Poll-Everywhere) that prevent us from using Poll Everywhere embedded in RevealJS for now. 
 
 - How do we create a roster?
   - Navigate to the participants page in Poll Everywhere.
@@ -33,27 +34,17 @@ At the beginning of each in-person lab session students will complete a warm-up 
 
 #### Current issues
 
-- After creating a RevealJS slide deck, Poll Everywhere activities aren't displayed when we open the slides by double-clicking the HTML file.
-  - Is this because only one activity can be active at a time?
-  - Is it still an issue if we serve the slides from GitHub pages?
-  - Is it still an issue if we try a different embed type (i.e., Response link, PollEv page, or Live presentation view)
-
-- How would this work in practice?
-  - Open the lab warm-up in gh-pages.
-  - Advance through the slides.
-  - Students answer polls as the come up. But, which activities do they see? I think the active activity is based on:
-    - What is showing in presenter view on on the PE website or 
-    - The current PowerPoint slide the presenter is using.
-    - I'm not sure that PE will recognize the activity being shown on a RevealJS slide. I guess that's what we need to figure out.
-      - If we use response link, the student can complete the activity at any time, but they need to do it from inside of the RevealJS presentation. There is no QR code or anything.  Also, the results don't show on the screen. This is meant for embedding a poll in a website and having people complete it asynchronously. This isn't really what we want. 
-      - If we use PollEv page, I need to individually activate each activity for it to work. That sort of defeats the purpose.
-      - If we use Live presentation, I need to individually activate each activity for it to work. That sort of defeats the purpose.
-
-- Should we turn epi3_public into a website? Students would click on links to view lab HTML files and RevealJS presentations. Test this out with one lab and one lab warm-up. test_quarto_class_website.
+Trying out PowerPoint
 
 - Should we try out a PowerPoint alternative?
-  - Add R code with Quarto or OfficeR
-  - Then, add PE activities to the slide deck. Would I have to add them again from scratch each time I make a change to the R code?
+  - Add R code with Quarto or OfficeR?
+  - Then, add PE activities to the slide deck. 
+  - Would I have to add them again from scratch each time I make a change to the R code?
+
+- How would this work in practice?
+  - Open the lab warm-up in PowerPoint.
+  - Advance through the slides.
+  - Students answer polls as they come up.
 
 ## In-class labs
 
