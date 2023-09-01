@@ -36,6 +36,7 @@ At the beginning of each in-person lab session students will complete a warm-up 
 - After creating a RevealJS slide deck, Poll Everywhere activities aren't displayed when we open the slides by double-clicking the HTML file.
   - Is this because only one activity can be active at a time?
   - Is it still an issue if we serve the slides from GitHub pages?
+    - When I use this method, the slide show, rather than the website index page, is shown by default. 
   - Is it still an issue if we try a different embed type (i.e., Response link, PollEv page, or Live presentation view)
 
 - How would this work in practice?
