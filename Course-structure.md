@@ -50,6 +50,12 @@ Trying out PowerPoint
 
 Each week there will be an in-class lab assignment. It will be an opportunity for students to practice applying that week’s concepts with the help of the instructor and TA. 
 
+### Questions
+
+- Should we use question numbers in the question title?
+- Should we provide the correct answer in a textbox immediately after the original question?
+- Even if we provide immediate feedback in a textbox, we still need to put correct answer feedback in the feedback section of the original question. Sometimes, the feedback textbox gets lost, and it is never added to the question banks. It's good practice to just keep the answer feedback with the original question.
+
 ## Module quizzes
 
 Each week there will be a module quiz. The module quizzes will be mixed mode (multiple choice, multiple answer, fill in the blank, short answer, essay). They will be open-book and open-note. They are designed to assess students’ comprehension of course materials and their ability to independently apply the concepts we’ve covered in the course to novel epidemiologic scenarios. 
