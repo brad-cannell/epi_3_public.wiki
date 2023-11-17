@@ -49,4 +49,5 @@ There is some good summary info on [this page](https://anderson.teamdynamix.com/
 
 **2023-11-17**: Are question banks even worth the effort? What is the payoff for all the extra work associated with creating question banks?
 - I think the big one might be that you can randomly select questions from a pool of questions for exams. However, the exams in this course aren't really set up to be conducive to that strategy. Many of the questions build off of one another. 
+- Another one might be the ability to reuse questions on multiple quizzes. Again, I don't really do that.
 - For now, I think I'm just going to create classic quizzes without worrying about question banks.
