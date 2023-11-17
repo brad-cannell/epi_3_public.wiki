@@ -15,6 +15,8 @@ Here are some notes on "new" quizzes and item banks in Canvas
 
 ### Here are some of the issues with new quizzes and item banks
 
+- You have to set the point value in two places. You set a point value for each question, but that doesn't automatically set the point value for the entire quiz. You have to set the point value for the quiz separately. Then, you have to remember to update the total quiz points if you make a change to the quiz questions.
+
 - It isn't possible to move/copy multiple item bank questions at once.
 
 - I don't think it's possible to [rearrange the order of questions within an item bank](https://community.canvaslms.com/t5/Idea-Conversations/Rearrange-order-for-items-in-a-New-Quiz-item-bank/idi-p/453092).
