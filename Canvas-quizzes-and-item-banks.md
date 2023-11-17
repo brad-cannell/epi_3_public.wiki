@@ -45,8 +45,8 @@ There is some good summary info on [this page](https://anderson.teamdynamix.com/
 
 ### Bottom line
 
-2023-11-16: I started following the guidance on that page to convert my question banks to item banks and classic quizzes to new quizzes. Unfortunately, I didn't find out about this until we were already on case-control studies. I stopped because of the issues with the text feedback items in "new" quizzes and item banks. I switched back to using classic quizzes and question banks.
+**2023-11-16**: I started following the guidance on that page to convert my question banks to item banks and classic quizzes to new quizzes. Unfortunately, I didn't find out about this until we were already on case-control studies. I stopped because of the issues with the text feedback items in "new" quizzes and item banks. I switched back to using classic quizzes and question banks.
 
-2023-11-17: Are question banks even worth the effort? What is the payoff for all the extra work associated with creating question banks?
+**2023-11-17**: Are question banks even worth the effort? What is the payoff for all the extra work associated with creating question banks?
 - I think the big one might be that you can randomly select questions from a pool of questions for exams. However, the exams in this course aren't really set up to be conducive to that strategy. Many of the questions build off of one another. 
 - For now, I think I'm just going to create classic quizzes without worrying about question banks.
