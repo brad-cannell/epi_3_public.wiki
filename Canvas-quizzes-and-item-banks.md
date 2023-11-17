@@ -13,6 +13,8 @@ There is some good summary info on [this page](https://anderson.teamdynamix.com/
 
 - Questions can be tagged and they can be added to more than one bank.
 
+- The exam can be exported as a pdf.
+
 ### Here are some of the issues with new quizzes and item banks
 
 - You have to set the point value in two places. You set a point value for each question, but that doesn't automatically set the point value for the entire quiz. You have to set the point value for the quiz separately. Then, you have to remember to update the total quiz points if you make a change to the quiz questions.
