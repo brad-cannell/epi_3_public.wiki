@@ -24,12 +24,14 @@ Here are some notes on "new" quizzes and item banks in Canvas
 - When you add every question from the item bank to a quiz wholesale, you can change the order of the items. If you want to control the order, you have to add each item once at a time.
 
 - There are no more text "questions." There are stimulus questions, but they can't stand alone in the same way text questions could. That changes the question, question feedback model that I've been using for labs.
-  - I created a workaround (see Test lab stimulus model). However, it requires a lot of work and the having to click "I get it and I'm ready to move on" for each feedback question is a pain for the students.
+  - I created a workaround (see Test lab stimulus model). However, it requires a lot of work and having to click "I get it and I'm ready to move on" for each feedback question is a pain for the students.
   - I'm tempted to say that I want to continue using classic quizzes for now. However, is this the future of Canvas? Will I need to adapt at some point regardless? I guess I can always cross that bridge when I come to it.
 
 ### Here are some of the nice things about the classic quizzes and question banks
 
 - I can use text feedback boxes in the labs.
+
+- You can add all questions from a question bank to a classic quiz and then rearrange the order of the questions. You can only control the order of questions in a "new" quiz if you add them one at a time. 
 
 ### Here are some of the nice things about the classic quizzes and question banks
 
