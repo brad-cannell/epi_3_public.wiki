@@ -25,8 +25,6 @@ Here are some notes on "new" quizzes and item banks in Canvas
   - I created a workaround (see Test lab stimulus model). However, it requires a lot of work and the having to click "I get it and I'm ready to move on" for each feedback question is a pain for the students.
   - I'm tempted to say that I want to continue using classic quizzes for now. However, is this the future of Canvas? Will I need to adapt at some point regardless? I guess I can always cross that bridge when I come to it.
 
-2023-11-16: I started following the guidance on that page to convert my question banks to item banks and classic quizzes to new quizzes. Unfortunately, I didn't find out about this until we were already on case-control studies. I stopped because of the issues with the text feedback items in "new" quizzes and item banks. I switched back to using classic quizzes and question banks.
-
 ### Here are some of the nice things about the classic quizzes and question banks
 
 - I can use text feedback boxes in the labs.
@@ -34,3 +32,5 @@ Here are some notes on "new" quizzes and item banks in Canvas
 ### Here are some of the nice things about the classic quizzes and question banks
 
 - I can't import quiz zip files into a question bank as I could for item banks.
+
+2023-11-16: I started following the guidance on that page to convert my question banks to item banks and classic quizzes to new quizzes. Unfortunately, I didn't find out about this until we were already on case-control studies. I stopped because of the issues with the text feedback items in "new" quizzes and item banks. I switched back to using classic quizzes and question banks.
