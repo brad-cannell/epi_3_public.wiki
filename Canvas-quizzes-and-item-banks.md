@@ -1,0 +1,28 @@
+Here are some notes on "new" quizzes and item banks in Canvas
+
+## Quiz banks vs item banks
+
+2023-11-16: There is some good summary info on [this page](https://anderson.teamdynamix.com/TDClient/1844/Portal/KB/ArticleDet?ID=143795#:~:text=Question%20Banks%20are%20tied%20to,listed%20as%20an%20instructor%20in.).
+
+### Here are some of the nice things about the new quizzes and item banks
+
+- You can add existing quiz questions directly to an item bank.
+  - Workaround for this is just to find them in the "Unfiled Questions" bank and move them to the question bank you want them in.
+
+- Changes made to a question in an item bank are automatically pushed to the "live" question in a quiz and vice versa. (Tested in both directions)
+
+- Questions can be tagged and they can be added to more than one bank.
+
+### Here are some of the issues with new quizzes and item banks
+
+- It isn't possible to move/copy multiple item bank questions at once.
+
+- I don't think it's possible to [rearrange the order of questions within an item bank](https://community.canvaslms.com/t5/Idea-Conversations/Rearrange-order-for-items-in-a-New-Quiz-item-bank/idi-p/453092).
+
+- When you add every question from the item bank to a quiz wholesale, you can change the order of the items. If you want to control the order, you have to add each item once at a time.
+
+- There are no more text "questions." There are stimulus questions, but they can't stand alone in the same way text questions could. That changes the question, question feedback model that I've been using for labs.
+  - I created a workaround (see Test lab stimulus model). However, it requires a lot of work and the having to click "I get it and I'm ready to move on" for each feedback question is a pain for the students.
+  - I'm tempted to say that I want to continue using classic quizzes for now. However, is this the future of Canvas? Will I need to adapt at some point regardless? I guess I can always cross that bridge when I come to it.
+
+2023-11-16: I started following the guidance on that page to convert my question banks to item banks and classic quizzes to new quizzes. Unfortunately, I didn't find out about this until we were already on case-control studies. I stopped because of the issues with the text feedback items in "new" quizzes and item banks. I switched back to using classic quizzes and question banks.
