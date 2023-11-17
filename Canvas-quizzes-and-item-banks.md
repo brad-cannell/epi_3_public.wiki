@@ -2,7 +2,7 @@ Here are some notes on "new" quizzes and item banks in Canvas
 
 ## Quiz banks vs item banks
 
-2023-11-16: There is some good summary info on [this page](https://anderson.teamdynamix.com/TDClient/1844/Portal/KB/ArticleDet?ID=143795#:~:text=Question%20Banks%20are%20tied%20to,listed%20as%20an%20instructor%20in.).
+2023-11-16: There is some good summary info on [this page](https://anderson.teamdynamix.com/TDClient/1844/Portal/KB/ArticleDet?ID=143795#:~:text=Question%20Banks%20are%20tied%20to,listed%20as%20an%20instructor%20in.
 
 ### Here are some of the nice things about the new quizzes and item banks
 
@@ -37,6 +37,13 @@ Here are some notes on "new" quizzes and item banks in Canvas
 
 - I can't save textbox items to a question bank. This is an important limitation for labs. I can't save the feedback items.
 
+  - Actually, this isn't true. However, you have to create the textbox items directly in the question bank. Textbox items that are created in a quiz won't show up in the "Unfiled Questions" question bank.
+
+- Changes made to questions in a quiz aren't synced back to the question bank and changes made to a question in a question bank aren't synced back to a quiz. This means manual updating of questions in multiple locations. 
+
 - I can't import quiz zip files into a question bank as I could for item banks.
 
 2023-11-16: I started following the guidance on that page to convert my question banks to item banks and classic quizzes to new quizzes. Unfortunately, I didn't find out about this until we were already on case-control studies. I stopped because of the issues with the text feedback items in "new" quizzes and item banks. I switched back to using classic quizzes and question banks.
+
+2023-11-17: Are question banks even worth the effort? What is the payoff for all the extra work associated with creating question banks?
+- I think the big one might be that you can randomly select questions from a pool of questions for exams. However, the exams in this course aren't really set up to be conducive to that strategy. Many of the questions build off of one another. 
