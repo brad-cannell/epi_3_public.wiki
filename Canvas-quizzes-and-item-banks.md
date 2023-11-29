@@ -55,3 +55,9 @@ There is some good summary info on [this page](https://anderson.teamdynamix.com/
 - I think the big one might be that you can randomly select questions from a pool of questions for exams. However, the exams in this course aren't really set up to be conducive to that strategy. Many of the questions build off of one another. 
 - Another one might be the ability to reuse questions on multiple quizzes. Again, I don't really do that.
 - For now, I think I'm just going to create classic quizzes without worrying about question banks.
+
+**2023-11-29**
+- Another option is to create a question. Create a separate stimulus with the solution to the previous question. Create a reusable yes/no "are you ready to move on" question that can be linked to the feedback stimulus. 
+- Adding that reusable yes/no "are you ready to move on" question that is linked to the feedback stimulus is really the only additional step, and it's reusable. So, it shouldn't be that much more burden. 
+- The advantage is that I can add the questions and stimulus to the item bank if I want to at some point in the future. 
+- I can also download a PDF of the exams.
